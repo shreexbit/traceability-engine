@@ -1,0 +1,16 @@
+[
+  {
+    "system_rule_id": "SYS_RULE_001",
+    "system_name": "Loan Underwriting Engine",
+    "parameter": "MAX_LTV",
+    "value": 0.75,
+    "description": "System restricts retail mortgage loan approvals to a maximum LTV of 75 percent."
+  },
+  {
+    "system_rule_id": "SYS_RULE_002",
+    "system_name": "Legacy Loan Processing System",
+    "parameter": "MAX_LTV",
+    "value": 0.85,
+    "description": "Legacy system allows loan approval up to 85 percent LTV."
+  }
+]

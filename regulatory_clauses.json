@@ -1,0 +1,18 @@
+[
+  {
+    "clause_id": "RBI_LTV_001",
+    "source": "Regulator",
+    "regulation_name": "Retail Mortgage Lending Guidelines",
+    "metric": "LTV",
+    "limit_percent": 75,
+    "text": "Banks must ensure that retail mortgage loans do not exceed a Loan-to-Value ratio of 75 percent."
+  },
+  {
+    "clause_id": "RBI_LTV_002",
+    "source": "Regulator",
+    "regulation_name": "Housing Finance Norms",
+    "metric": "LTV",
+    "limit_percent": 75,
+    "text": "The maximum permissible Loan-to-Value ratio for retail home loans shall be capped at seventy-five percent."
+  }
+]
